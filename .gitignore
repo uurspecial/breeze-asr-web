@@ -1,0 +1,20 @@
+# 忽略虛擬環境
+.venv/
+venv/
+env/
+
+# 忽略 Python 快取檔案
+__pycache__/
+*.pyc
+
+# 忽略生成的音檔
+*.mp3
+*.wav
+
+# 忽略 Gradio 生成的暫存紀錄
+flagged_data_dir/
+flagged/
+logs.csv
+
+# Mac 系統隱藏檔 (如果你用 Mac)
+.DS_Store
