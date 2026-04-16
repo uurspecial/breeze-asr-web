@@ -1,7 +1,7 @@
 # Breeze ASR Web
 
 這是一個使用 Gradio 建立的 Breeze 語音對話範例應用，結合語音辨識、自動回覆與語音輸出。
-
+![Breeze 語音助理介面](images/demo.png)
 ## 1. 系統使用模型
 
 - **ASR 模型**：`MediaTek-Research/Breeze-ASR-25`
